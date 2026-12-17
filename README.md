@@ -1,164 +1,114 @@
 
-# Hi, I'm Sagar Pawar 👋
+<div align="center">
 
-### Full-Stack Software Developer | Mobile · Web · Backend · Cloud
+# Hey, I'm Sagar Pawar 👋
 
-I build applications from idea to production, with nearly two years of professional experience across mobile, web and desktop development.
+**Software Developer · Product Builder · Curious Engineer**
 
-My interests go beyond building user interfaces. I enjoy understanding how systems work, solving engineering problems, improving application performance and building reliable, maintainable software.
+Mobile • Web • Backend • Cloud
 
-🌐 [Portfolio](https://my-portfolio-sagarsp027.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/sagar-pawar-844781250/) · 📄 [Resume](https://my-portfolio-sagarsp027.vercel.app/assets/resume/Sagar_Pawar_Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-sagarsp027.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-pawar-844781250/)
+[![Resume](https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=readme&logoColor=white)](https://my-portfolio-sagarsp027.vercel.app/assets/resume/Sagar_Pawar_Resume.pdf)
 
----
-
-## 🚀 What I Do
-
-- Build cross-platform Android and iOS applications.
-- Develop responsive web applications and administrative platforms.
-- Design REST APIs, database schemas and backend workflows.
-- Optimize application performance, rendering, startup time and app size.
-- Integrate native Android capabilities using Kotlin.
-- Debug production issues across the application stack.
-- Deploy applications using AWS and automated CI/CD workflows.
+</div>
 
 ---
 
-## 🛠️ My Engineering Toolkit
+### A little about me
 
-### Languages
+I'm a software developer based in India with nearly two years of experience building mobile, web and desktop applications.
 
-![Languages](https://skillicons.dev/icons?i=js,ts,kotlin,html,css)
+I started with frontend development and gradually became curious about everything behind an application — APIs, databases, native modules, infrastructure and production systems.
 
-### Mobile & Web Development
+These days, you'll find me building my own products, exploring how things work under the hood, or playing volleyball.
 
-![Frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind)
+### Things I work with
 
-React Native CLI · Expo · React Navigation · TanStack Query · Zustand · Native Android Modules
+<div align="center">
 
-### Backend & Databases
+[![My Skills](https://skillicons.dev/icons?i=js,ts,kotlin,react,nextjs,nodejs,express,postgres,mongodb,sqlite,aws,docker,firebase,githubactions,git,redux&perline=8)](https://skillicons.dev)
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,sqlite)
+</div>
 
-REST APIs · Authentication · Authorization · Sequelize · Socket.IO
+<details>
+<summary>More about my technical stack</summary>
 
-### Cloud & DevOps
+<br>
 
-![Cloud](https://skillicons.dev/icons?i=aws,docker,githubactions,vercel)
-
-AWS EC2 · S3 · IAM · CloudWatch · CI/CD
-
-### Developer Tools
-
-![Tools](https://skillicons.dev/icons?i=git,github,gitlab,postman,androidstudio)
-
-Xcode · Firebase · Google Play Console · App Store Connect
-
----
-
-## 💼 Selected Professional Work
-
-Applications I have contributed to as part of professional development teams.
-
-| Project | Engineering Focus |
+| Area | Technologies |
 | :--- | :--- |
-| **Visualible** | Digital reading platform, complex admin workflows, API integration and production debugging |
-| **KickScore** | Real-time sports data, list virtualization, pagination, notifications and mobile performance |
-| **Veels** | Media rendering, streaming performance and reusable frontend architecture |
-| **Joyvoy** | Payment workflows, navigation reliability, currency handling and mobile application delivery |
+| Mobile | React Native CLI, Expo, React Navigation, Native Modules |
+| Web | React.js, Next.js, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs, Socket.IO |
+| Database | PostgreSQL, MongoDB, SQLite, Sequelize |
+| State & Data | Redux Toolkit, Zustand, TanStack Query |
+| Infrastructure | AWS EC2, S3, IAM, CloudWatch, Docker |
+| Delivery | GitHub Actions, Play Console, App Store Connect |
 
-Explore my contributions and engineering case studies on my [Portfolio](https://my-portfolio-sagarsp027.vercel.app/).
+</details>
 
 ---
 
-## 💡 Built Out of Curiosity
+### Building outside of work
 
 *Exploring ideas, solving real-world problems and learning by building.*
 
-### FindShopEasily
+#### 📍 FindShopEasily
 
-A location-based product discovery platform connecting customers with nearby retail shops.
+An attempt to make local product discovery easier.
 
-- End-to-end mobile, web and backend development.
-- Relational database design and location-based search.
-- Customer applications and administrative platforms.
-- AWS infrastructure and GitHub Actions CI/CD.
+Building the entire product — customer applications, admin platforms, backend APIs, database architecture and cloud infrastructure.
 
-**Stack:** React Native · Next.js · Node.js · PostgreSQL · AWS
+`React Native` `Next.js` `Node.js` `PostgreSQL` `AWS`
 
-**Status:** Pre-launch
+![Status](https://img.shields.io/badge/Status-Pre--launch-EAB308?style=flat-square)
 
-### FocusLock
+#### 🔒 FocusLock
 
-An Android productivity application exploring native operating system capabilities beyond standard React Native APIs.
+A productivity app that goes beyond the JavaScript layer.
 
-- Native Android application blocking using Kotlin.
-- AccessibilityService and ForegroundService integration.
-- Custom React Native native modules.
-- PIN protection and biometric authentication.
-- SQLite-based focus sessions and productivity analytics.
+Exploring native Android capabilities through application blocking, Kotlin services, biometric authentication and local productivity analytics.
 
-**Stack:** React Native · TypeScript · Kotlin · SQLite
+`React Native` `Kotlin` `Android Native APIs` `SQLite`
 
-[Available on Google Play](https://play.google.com/store/apps/details?id=com.focuslock.productivity)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.focuslock.productivity)
 
-### NK Two Wheelers
+#### 🏍️ NK Two Wheelers
 
-A full-stack automobile service management application.
+A full-stack application for managing automobile service bookings, slot availability and staff assignments.
 
-- Service appointment booking and slot availability.
-- Staff assignment and administrative workflows.
-- QR-based discounts and push notifications.
-
-**Stack:** React Native · Next.js · Node.js · MongoDB
+`React Native` `Next.js` `Node.js` `MongoDB`
 
 ---
 
-## 🧠 Engineering in the AI Era
+### From my professional journey
 
-> AI accelerates development. Engineering fundamentals make it reliable.
+| Project | What I worked on |
+| :--- | :--- |
+| [Visualible](https://visualible.com/) | Reader applications, admin workflows, APIs and production debugging |
+| [KickScore](https://play.google.com/store/apps/details?id=com.app.kickscore) | Real-time data, mobile performance and notification reliability |
+| [Veels](https://beta.theveelsnetwork.com/) | Media rendering and reusable frontend architecture |
+| **Joyvoy** | Payments, navigation and mobile application reliability |
 
-I use AI-assisted development to improve productivity while continuously strengthening my technical understanding and engineering judgment.
-
-My approach:
-
-Understand → Design → Build → Review → Validate → Deploy
-
-- Understand the problem before implementing a solution.
-- Evaluate technical decisions and trade-offs.
-- Review and understand AI-generated code.
-- Investigate root causes instead of applying temporary fixes.
-- Prioritize readability, performance, security and maintainability.
-- Take responsibility for the applications I build.
+[Explore my work →](https://my-portfolio-sagarsp027.vercel.app/)
 
 ---
 
-## 🌱 Currently Exploring
+### Currently curious about
 
-- React Native New Architecture
-- Fabric Renderer
-- Advanced SQL and database optimization
-- System Design
-- Backend Scalability
-- Native Android Engineering
-
----
-
-## 🏐 Beyond Engineering
-
-Outside software development, I enjoy playing volleyball, exploring product ideas and learning through experimentation.
-
-I believe curiosity, consistency and continuous learning are essential for long-term growth.
+- React Native New Architecture & Fabric
+- Advanced SQL and database internals
+- System design and backend scalability
+- Native Android engineering
+- Better ways to build software with AI
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-pawar-844781250/)
+**There's always something new to understand, improve or build.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-sagarsp027.vercel.app/)
+Developer by profession. Builder by curiosity. 🏐
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SPpawar027)
-
----
-
-**Build with AI. Think like an engineer.**
+</div>
