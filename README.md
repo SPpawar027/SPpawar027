@@ -1,65 +1,164 @@
 
-# Hi there, I'm Sagar  👋
+# Hi, I'm Sagar Pawar 👋
 
-I'm a Frontend Developer passionate about Building functional website . I enjoy learning new tools/skills and working on React JS
+### Full-Stack Software Developer | Mobile · Web · Backend · Cloud
 
-- 🌱 I’m currently learning Redux
-- 💬 Ask me about Frontend
-- 📫 How to reach me: LinkedIn : www.linkedin.com/in/sagar-pawar-844781250
-- ⚡ Fun fact: 
+I build applications from idea to production, with nearly two years of professional experience across mobile, web and desktop development.
 
-## 📊 GitHub Stats
+My interests go beyond building user interfaces. I enjoy understanding how systems work, solving engineering problems, improving application performance and building reliable, maintainable software.
 
+🌐 [Portfolio](https://my-portfolio-sagarsp027.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/sagar-pawar-844781250/) · 📄 [Resume](https://my-portfolio-sagarsp027.vercel.app/assets/resume/Sagar_Pawar_Resume.pdf)
 
-https://github.com/SPpawar027
+---
 
-[![SPpawar027's GitHub | Stats](https://stats.quira.sh/SPpawar027/github?theme=light)](https://quira.sh?utm_source=widgets&utm_campaign=SPpawar027)
+## 🚀 What I Do
 
-## 🛠️ My Favorite Tools
+- Build cross-platform Android and iOS applications.
+- Develop responsive web applications and administrative platforms.
+- Design REST APIs, database schemas and backend workflows.
+- Optimize application performance, rendering, startup time and app size.
+- Integrate native Android capabilities using Kotlin.
+- Debug production issues across the application stack.
+- Deploy applications using AWS and automated CI/CD workflows.
 
-### Programming Languages
-- HTML
-- CSS
-- TailWind CSS
-- JavaScript
-- React JS
-- Redux
-- Github
+---
 
-### Tools & Technologies
-<div display="flex" gap="20px">
-<img src="https://e7.pngegg.com/pngimages/780/934/png-clipart-html-logo-html5-logo-icons-logos-emojis-tech-companies-thumbnail.png" alt="Skill Name" width="70" height="70"> 
+## 🛠️ My Engineering Toolkit
 
-<img src="https://cdn-icons-png.flaticon.com/512/919/919826.png" alt="Skill Name" width="70" height="70">
-<img src="https://getlogovector.com/wp-content/uploads/2021/01/tailwind-css-logo-vector.png" alt="Skill Name" width="90" height="70">
-  <img src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Logo.png" alt="Skill Name" width="80" height="70">
-  <img src="https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-512.png" alt="Skill Name" width="70" height="70">
-   <img src="https://banner2.cleanpng.com/20180511/zie/avcispo5e.webp" alt="Skill Name" width="90" height="70">
-    <img src="https://banner2.cleanpng.com/20180711/iqy/aawpwnuou.webp" alt="Skill Name" width="70" height="70">
-  
-</div>
+### Languages
 
+![Languages](https://skillicons.dev/icons?i=js,ts,kotlin,html,css)
 
+### Mobile & Web Development
 
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind)
 
-### Projects
-- [Project 1]  https://e-bharat-ecommerse.vercel.app/
-- [Project 2]  https://countries-project-using-js.vercel.app/
-- [Project 3]  https://focus-on-today-one.vercel.app/
+React Native CLI · Expo · React Navigation · TanStack Query · Zustand · Native Android Modules
 
+### Backend & Databases
 
+![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,sqlite)
 
+REST APIs · Authentication · Authorization · Sequelize · Socket.IO
 
+### Cloud & DevOps
 
+![Cloud](https://skillicons.dev/icons?i=aws,docker,githubactions,vercel)
 
-## 📫 Connect with Me
+AWS EC2 · S3 · IAM · CloudWatch · CI/CD
 
-www.linkedin.com/in/sagar-pawar-844781250
+### Developer Tools
 
-https://x.com/previous_y
+![Tools](https://skillicons.dev/icons?i=git,github,gitlab,postman,androidstudio)
 
-[![SPpawar027's GitHub | Languages Over Time](https://stats.quira.sh/SPpawar027/languages-over-time?theme=dark)](https://quira.sh?utm_source=widgets&utm_campaign=SPpawar027)
+Xcode · Firebase · Google Play Console · App Store Connect
 
+---
 
+## 💼 Selected Professional Work
 
+Applications I have contributed to as part of professional development teams.
 
+| Project | Engineering Focus |
+| :--- | :--- |
+| **Visualible** | Digital reading platform, complex admin workflows, API integration and production debugging |
+| **KickScore** | Real-time sports data, list virtualization, pagination, notifications and mobile performance |
+| **Veels** | Media rendering, streaming performance and reusable frontend architecture |
+| **Joyvoy** | Payment workflows, navigation reliability, currency handling and mobile application delivery |
+
+Explore my contributions and engineering case studies on my [Portfolio](https://my-portfolio-sagarsp027.vercel.app/).
+
+---
+
+## 💡 Built Out of Curiosity
+
+*Exploring ideas, solving real-world problems and learning by building.*
+
+### FindShopEasily
+
+A location-based product discovery platform connecting customers with nearby retail shops.
+
+- End-to-end mobile, web and backend development.
+- Relational database design and location-based search.
+- Customer applications and administrative platforms.
+- AWS infrastructure and GitHub Actions CI/CD.
+
+**Stack:** React Native · Next.js · Node.js · PostgreSQL · AWS
+
+**Status:** Pre-launch
+
+### FocusLock
+
+An Android productivity application exploring native operating system capabilities beyond standard React Native APIs.
+
+- Native Android application blocking using Kotlin.
+- AccessibilityService and ForegroundService integration.
+- Custom React Native native modules.
+- PIN protection and biometric authentication.
+- SQLite-based focus sessions and productivity analytics.
+
+**Stack:** React Native · TypeScript · Kotlin · SQLite
+
+[Available on Google Play](https://play.google.com/store/apps/details?id=com.focuslock.productivity)
+
+### NK Two Wheelers
+
+A full-stack automobile service management application.
+
+- Service appointment booking and slot availability.
+- Staff assignment and administrative workflows.
+- QR-based discounts and push notifications.
+
+**Stack:** React Native · Next.js · Node.js · MongoDB
+
+---
+
+## 🧠 Engineering in the AI Era
+
+> AI accelerates development. Engineering fundamentals make it reliable.
+
+I use AI-assisted development to improve productivity while continuously strengthening my technical understanding and engineering judgment.
+
+My approach:
+
+Understand → Design → Build → Review → Validate → Deploy
+
+- Understand the problem before implementing a solution.
+- Evaluate technical decisions and trade-offs.
+- Review and understand AI-generated code.
+- Investigate root causes instead of applying temporary fixes.
+- Prioritize readability, performance, security and maintainability.
+- Take responsibility for the applications I build.
+
+---
+
+## 🌱 Currently Exploring
+
+- React Native New Architecture
+- Fabric Renderer
+- Advanced SQL and database optimization
+- System Design
+- Backend Scalability
+- Native Android Engineering
+
+---
+
+## 🏐 Beyond Engineering
+
+Outside software development, I enjoy playing volleyball, exploring product ideas and learning through experimentation.
+
+I believe curiosity, consistency and continuous learning are essential for long-term growth.
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-pawar-844781250/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-sagarsp027.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SPpawar027)
+
+---
+
+**Build with AI. Think like an engineer.**
